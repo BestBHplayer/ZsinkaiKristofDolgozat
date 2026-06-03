@@ -1,34 +1,74 @@
-*{box-sizing: border-box;
-font-family: sans-serif, Arial, Helvetica, sans-serif}
-nav{text-align: center;
+* {
+    box-sizing: border-box;
+    font-family: sans-serif, Arial, Helvetica, sans-serif
 }
-a{text-decoration: none;
-color: black;
-margin: 0px 15px 0px 15px}
-h1{
+
+nav {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    margin: 0px 15px 0px 15px;
+}
+
+a:hover {
+    color: deepskyblue
+}
+
+h1 {
     text-align: center;
     margin: 120px 0px 15px 25px;
 }
-p{text-align: center;
-color: white;}
-li{margin: 10px 0px 25px 10px;
-color:white}
-header{background-image:url(forrasok/fooldal_forrasok/torino.png);
-background-size: cover;
-color: white}
-body{margin: 0px 0px 0px 0px;}
-img{max-width: 100%;
-align-items: center;}
-article{
+
+p {
+    text-align: center;
+    color: white;
+}
+
+li {
+    margin: 10px 0px 25px 10px;
+    color: white
+}
+
+header {
+    background-image: url(forrasok/fooldal_forrasok/torino.png);
+    background-size: cover;
+    color: white
+}
+
+body {
+    margin: 0px 0px 0px 0px;
+}
+
+img {
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    text-align: center;
+    border-radius: 50px;
+    border: 25px solid white
+}
+
+article {
+
+
     display: grid;
-    grid-template-columns: 25% 25% 25%;
+    grid-template-columns: auto 25% auto;
+    gap: 2%;
+    background-image: url(forrasok/fooldal_forrasok/torino.png);
+    background-size: cover;
+
+
 
 }
+
 @media screen and (max-width: 600px) {
 
     nav {
         width: 100%;
         grid-template-columns: 1fr;
     }
-
+  
 }
