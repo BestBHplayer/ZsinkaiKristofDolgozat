@@ -4,13 +4,31 @@ nav{text-align: center;
 }
 a{text-decoration: none;
 color: black;
-margin: 0px 0px 0px 15px}
+margin: 0px 15px 0px 15px}
 h1{
     text-align: center;
     margin: 120px 0px 15px 25px;
 }
-p{text-align: center;}
-li{margin: 10px 0px 25px 10px;}
+p{text-align: center;
+color: white;}
+li{margin: 10px 0px 25px 10px;
+color:white}
 header{background-image:url(forrasok/fooldal_forrasok/torino.png);
-background-size: cover;}
+background-size: cover;
+color: white}
 body{margin: 0px 0px 0px 0px;}
+img{max-width: 100%;
+align-items: center;}
+article{
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+
+}
+@media screen and (max-width: 600px) {
+
+    nav {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+}
